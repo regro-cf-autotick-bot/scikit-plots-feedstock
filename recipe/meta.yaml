@@ -28,7 +28,7 @@ source:
 # https://docs.conda.io/projects/conda-build/en/latest/resources/define-metadata.html#preprocessing-selectors
 build:
   # The number defaults to 0.
-  number: 10  # Release "0.4.0.post10"
+  number: 11
   # string: abc_h{{ PKG_HASH }}_{{ PKG_BUILDNUM }}
   skip: true  # [py<38]
   # skip: true  # [python_impl == "pypy"]  
